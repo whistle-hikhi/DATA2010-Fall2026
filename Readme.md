@@ -33,3 +33,4 @@ Canvas Links: [Canvas](https://vinuni.instructure.com/courses/3364)
 | 05 | [Data Wrangling & Cleaning](Week_05/Week_05.md) |
 | 06 | [Revision (Weeks 1–5)](Week_06/Week_06.md) |
 | 07 | [Reproducibility with Docker](Week_07/Week_07.md) |
+| 12 | [Importing Data into R: Spreadsheets & Databases](Week_12/Week_12.md) |
